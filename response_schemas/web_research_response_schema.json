@@ -1,0 +1,19 @@
+{
+  "agent_name": "Web Research Agent",
+  "agent_id": "699c69d6c4b74c5a83ecea59",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "findings": [
+      {
+        "content": "string",
+        "source_url": "string",
+        "source_type": "string",
+        "relevance": "string"
+      }
+    ],
+    "total_sources_checked": "string",
+    "search_summary": "string"
+  }
+}

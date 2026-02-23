@@ -1,0 +1,116 @@
+{
+  "agent_name": "Search Orchestrator Manager",
+  "agent_id": "699c69ee8efad8fd31d1f70b",
+  "description": "Coordinates the end-to-end search workflow: receives user inputs, routes to Query Expansion Agent, then Web Research Agent, then Data Structuring Agent, and aggregates the final structured intelligence report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "full_name": "string",
+    "aliases": [
+      "string"
+    ],
+    "company": "string",
+    "role_title": "string",
+    "bio_summary": "string",
+    "public_profiles": [
+      {
+        "platform": "string",
+        "url": "string",
+        "confidence": "string"
+      }
+    ],
+    "social_links": [
+      {
+        "platform": "string",
+        "url": "string"
+      }
+    ],
+    "mentions_and_articles": [
+      {
+        "title": "string",
+        "url": "string",
+        "source": "string",
+        "date": "string",
+        "snippet": "string"
+      }
+    ],
+    "contact_info": {
+      "email": "string",
+      "phone": "string",
+      "website": "string"
+    },
+    "location": "string",
+    "overall_confidence": "string",
+    "confidence_breakdown": {
+      "identity": "string",
+      "professional": "string",
+      "social_presence": "string",
+      "contact": "string"
+    },
+    "conflicting_info": [
+      "string"
+    ],
+    "sources": [
+      {
+        "url": "string",
+        "type": "string",
+        "reliability": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "full_name": "sample string",
+    "aliases": [
+      "sample string"
+    ],
+    "company": "sample string",
+    "role_title": "sample string",
+    "bio_summary": "sample string",
+    "public_profiles": [
+      {
+        "platform": "sample string",
+        "url": "sample string",
+        "confidence": "sample string"
+      }
+    ],
+    "social_links": [
+      {
+        "platform": "sample string",
+        "url": "sample string"
+      }
+    ],
+    "mentions_and_articles": [
+      {
+        "title": "sample string",
+        "url": "sample string",
+        "source": "sample string",
+        "date": "sample string",
+        "snippet": "sample string"
+      }
+    ],
+    "contact_info": {
+      "email": "sample string",
+      "phone": "sample string",
+      "website": "sample string"
+    },
+    "location": "sample string",
+    "overall_confidence": "sample string",
+    "confidence_breakdown": {
+      "identity": "sample string",
+      "professional": "sample string",
+      "social_presence": "sample string",
+      "contact": "sample string"
+    },
+    "conflicting_info": [
+      "sample string"
+    ],
+    "sources": [
+      {
+        "url": "sample string",
+        "type": "sample string",
+        "reliability": "sample string"
+      }
+    ]
+  }
+}

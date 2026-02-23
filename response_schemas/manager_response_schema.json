@@ -1,0 +1,57 @@
+{
+  "agent_name": "Search Orchestrator Manager",
+  "agent_id": "699c69ee8efad8fd31d1f70b",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "full_name": "string",
+    "aliases": ["string"],
+    "company": "string",
+    "role_title": "string",
+    "bio_summary": "string",
+    "public_profiles": [
+      {
+        "platform": "string",
+        "url": "string",
+        "confidence": "string"
+      }
+    ],
+    "social_links": [
+      {
+        "platform": "string",
+        "url": "string"
+      }
+    ],
+    "mentions_and_articles": [
+      {
+        "title": "string",
+        "url": "string",
+        "source": "string",
+        "date": "string",
+        "snippet": "string"
+      }
+    ],
+    "contact_info": {
+      "email": "string",
+      "phone": "string",
+      "website": "string"
+    },
+    "location": "string",
+    "overall_confidence": "string",
+    "confidence_breakdown": {
+      "identity": "string",
+      "professional": "string",
+      "social_presence": "string",
+      "contact": "string"
+    },
+    "conflicting_info": ["string"],
+    "sources": [
+      {
+        "url": "string",
+        "type": "string",
+        "reliability": "string"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "agent_name": "Query Expansion Agent",
+  "agent_id": "699c69d6570fd1ab7e9cdb62",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "queries": ["string"],
+    "input_summary": "string",
+    "coverage_areas": ["string"]
+  }
+}
